@@ -39,10 +39,11 @@ Así la siguiente propuesta ya sale bien sin que te lo vuelva a decir.
 
 ## Estructura por defecto
 
-1. Lo que me contaste (el problema y lo que quiere conseguir, con sus palabras).
-2. Cómo lo voy a resolver, por partes.
-3. Qué recibes y cuándo.
-4. El precio, en una sola línea.
+Es un punto de partida genérico, pensado para que el usuario lo corrija con la suya.
+
+1. Presentación (quién eres y a qué te dedicas).
+2. La propuesta (qué vas a hacer para el cliente).
+3. El precio.
 
 ## Mi estructura
 
