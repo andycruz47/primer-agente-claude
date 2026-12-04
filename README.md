@@ -19,6 +19,7 @@ Y lo más importante, **nunca envía nada sin que tú lo apruebes.**
 - Una suscripción de Claude. Con el plan de 20 dólares al mes alcanza para empezar. Si vas a tener varias rutinas en
   distintas áreas de tu negocio, te conviene el de 100.
 - Una cuenta de Gmail y una de GitHub, las dos gratis.
+- Una cuenta gratis de Fathom para grabar tus llamadas con clientes. El plan gratis graba y transcribe sin límite.
 
 ## Paso 0 · La casa del agente
 
@@ -83,7 +84,8 @@ para actualizarla cada vez que trabajes.
 
 ## Paso 5 · Su trabajo, las propuestas
 
-Cuando un cliente te pida un trabajo por correo, dile **"arma la propuesta para este cliente"**. La primera va a salir
+Cuando un cliente te pida un trabajo por correo, dile **"arma la propuesta para este cliente"**. Si después tuvieron una llamada,
+copia la transcripción en Fathom (**Transcript → Copy Transcript**) y pásasela junto con el correo. La primera va a salir
 genérica. Corrígela pasándole una propuesta tuya de antes, sin el nombre del cliente. Luego dile *"mis propuestas van con
 esta estructura, guárdalo"*. La skill la anota y la siguiente ya sale como las tuyas.
 

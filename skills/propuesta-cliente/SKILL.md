@@ -13,6 +13,9 @@ Saca, con las palabras del cliente
 - lo que ya usa hoy (sus programas, su forma de trabajar);
 - cualquier fecha o límite que haya dicho.
 
+Si el usuario te pasa la transcripción de una llamada con el cliente, léela entera y saca de ahí también sus palabras.
+Lo que dijo en la llamada vale tanto como lo que escribió en el correo.
+
 Si falta algo importante para cotizar, anótalo como pregunta para el usuario. No lo inventes.
 
 ## Paso 2 · Arma la propuesta con la estructura del usuario
