@@ -47,6 +47,7 @@ Crea `CLAUDE.md` en la raíz con tres partes
 - Mis tareas van en mi app de tareas, ordenadas por cliente. Su dirección es <pendiente hasta crearla>.
 - Si un cliente pide un trabajo, arma la propuesta con la skill `propuesta-cliente` y déjala como borrador.
 - Las horas, siempre en la hora de mi país (<país>).
+- Cuando cambies tu manual o una skill porque te corregí, súbelo a GitHub, para que la tarea de la mañana use lo último.
 
 ## Lo que no haces nunca
 - No envías correos ni mensajes a nadie sin que yo lo apruebe. Todo queda como borrador.

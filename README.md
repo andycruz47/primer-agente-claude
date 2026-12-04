@@ -89,10 +89,15 @@ esta estructura, guárdalo"*. La skill la anota y la siguiente ya sale como las 
 
 ## Paso 6 · Que trabaje solo
 
-1. Pídele a Claude **"sube esta carpeta a un repositorio privado de mi GitHub"**. La primera vez te pide entrar con tu
-   cuenta.
-2. En la barra lateral entra a **Programadas**, luego **Nueva tarea** y **Configurar manualmente**.
-3. Ponle un nombre, por ejemplo *Revisión de la mañana*. En instrucciones pega esto
+1. Si no tienes cuenta de GitHub, créala gratis en github.com.
+2. Pídele a Claude **"instala lo que haga falta y sube esta carpeta a un repositorio privado de mi GitHub"**.
+   Si no tienes Git, lo instala. En Windows te van a salir una o dos ventanas pidiendo permiso para hacer cambios en el
+   equipo, y le dices que sí. Luego te da un código y la dirección `github.com/login/device`. Ábrela, pega el código y
+   dale a autorizar. Con eso crea el repositorio en privado y sube tu carpeta.
+3. Instala la app de Claude en tu GitHub (`github.com/apps/claude`) y dale acceso **solo a ese repositorio**. Sin esto,
+   la tarea en la nube no lo puede ver.
+4. En la barra lateral entra a **Programadas**, luego **Nueva tarea** y **Configurar manualmente**.
+5. Ponle un nombre, por ejemplo *Revisión de la mañana*. En instrucciones pega esto
 
 ```
 Lee mis correos nuevos desde ayer. Actualiza mis tareas por cliente en mi app de
@@ -101,11 +106,15 @@ pidió un trabajo, arma la propuesta con la skill propuesta-cliente y déjala co
 borrador. No envíes nada.
 ```
 
-4. En el activador elige **Diario** y la hora, por ejemplo las 7:00.
-5. En repositorio elige la carpeta que acabas de subir y dale a **Crear**.
-6. Dale a **Ejecutar ahora** una vez para probarla.
+6. En el activador elige **Diario** y la hora, por ejemplo las 7:00.
+7. En repositorio elige la carpeta que acabas de subir y dale a **Crear**.
+8. Dale a **Ejecutar ahora** una vez para probarla.
 
 Cada mañana corre sola, aunque tu computadora esté apagada. Lo que hizo lo ves en el historial de la tarea y en tu app.
+
+**Ojo con esto.** La tarea de la mañana trabaja con la copia que está en GitHub, no con la de tu computadora. Cada vez
+que le corrijas algo al agente (su manual o una propuesta), dile **"súbelo a GitHub"** para que la tarea use lo último.
+El manual que escribe `crear-agente` ya lleva esa regla.
 
 ## Licencia
 
